@@ -1,6 +1,6 @@
 # Production Line Balancing with Arena
 
-Principles of Simulation coursework, School of Industrial Engineering, University of Tehran, spring 2026. A team project by Nima Ansaripour, Fatemeh Beheshti Pour and Radin Jafari.
+Principles of Simulation coursework, School of Industrial Engineering, University of Tehran, spring 2026. A team project by Nima Ansaripour, Fatemeh Beheshtipour and Radin Jafari.
 
 We reconstructed a published manufacturing case in Arena to study how machine capacity, material handling and the mix of incoming parts affect assembly output. The practical question was whether relieving queues at individual machines would deliver enough matching parts to the assembly station to make the simulated operation profitable.
 
