@@ -4,6 +4,11 @@ Principles of Simulation coursework, School of Industrial Engineering, Universit
 
 We reconstructed a published manufacturing case in Arena to study how machine capacity, material handling and the mix of incoming parts affect assembly output. The practical question was whether relieving queues at individual machines would deliver enough matching parts to the assembly station to make the simulated operation profitable.
 
+## Team Members
+Nima Ansaripour -- [LinkedIn](https://www.linkedin.com/in/nima-ansaripour/) | [GitHub](https://github.com/nimvo-83)
+Fatemeh Beheshtipour [LinkedIn](https://www.linkedin.com/in/fatemeh-beheshtipour/) | [GitHub](https://github.com/ghazal-bhshtpr)
+Radin Jafari [LinkedIn](https://www.linkedin.com/in/radin-jafari-b2431a38b/)
+
 ## The production system
 
 Two machining lines feed one assembly station. The first makes two components that share most operations, but only one requires drilling. The second makes a housing that must pass inspection before a forklift takes it to assembly. Each finished unit requires two parts of the first type, four of the second, two accepted housings and ten externally supplied parts. A busy upstream machine can therefore keep producing while assembly waits for a different component.
