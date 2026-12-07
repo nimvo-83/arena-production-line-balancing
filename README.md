@@ -6,8 +6,8 @@ We reconstructed a published manufacturing case in Arena to study how machine ca
 
 ## Team Members
 Nima Ansaripour -- [LinkedIn](https://www.linkedin.com/in/nima-ansaripour/) | [GitHub](https://github.com/nimvo-83)
-Fatemeh Beheshtipour [LinkedIn](https://www.linkedin.com/in/fatemeh-beheshtipour/) | [GitHub](https://github.com/ghazal-bhshtpr)
-Radin Jafari [LinkedIn](https://www.linkedin.com/in/radin-jafari-b2431a38b/)
+Fatemeh Beheshtipour -- [LinkedIn](https://www.linkedin.com/in/fatemeh-beheshtipour/) | [GitHub](https://github.com/ghazal-bhshtpr)
+Radin Jafari -- [LinkedIn](https://www.linkedin.com/in/radin-jafari-b2431a38b/)
 
 ## The production system
 
