@@ -5,9 +5,9 @@ Principles of Simulation coursework, School of Industrial Engineering, Universit
 We reconstructed a published manufacturing case in Arena to study how machine capacity, material handling and the mix of incoming parts affect assembly output. The practical question was whether relieving queues at individual machines would deliver enough matching parts to the assembly station to make the simulated operation profitable.
 
 ## Team Members
-Nima Ansaripour -- [LinkedIn](https://www.linkedin.com/in/nima-ansaripour/) | [GitHub](https://github.com/nimvo-83)
-Fatemeh Beheshtipour -- [LinkedIn](https://www.linkedin.com/in/fatemeh-beheshtipour/) | [GitHub](https://github.com/ghazal-bhshtpr)
-Radin Jafari -- [LinkedIn](https://www.linkedin.com/in/radin-jafari-b2431a38b/)
+- Nima Ansaripour — [LinkedIn](https://www.linkedin.com/in/nima-ansaripour/) | [GitHub](https://github.com/nimvo-83)
+- Fatemeh Beheshtipour — [LinkedIn](https://www.linkedin.com/in/fatemeh-beheshtipour/) | [GitHub](https://github.com/ghazal-bhshtpr)
+- Radin Jafari — [LinkedIn](https://www.linkedin.com/in/radin-jafari-b2431a38b/)
 
 ## The production system
 
